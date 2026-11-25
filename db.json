@@ -11,89 +11,69 @@
       "cpf": "12345678910",
       "senha": "1234",
       "tipo": "medico",
-      "nome": "Ana dos Santos",
-      "url": "https://img.magnific.com/fotos-premium/foto-de-perfil-de-atraente-medico-de-familia-senhora-pacientes-consulta-amigavel-sorridente-confiavel-clinica-de-virologia-bracos-cruzados-usar-casaco-de-laboratorio-branco-estetoscopio-isolado-fundo-de-cor-cinza_1108314-393227.jpg",
-      "id": "3RGuzsQfjTk"
+      "nome": "Vanessa",
+      "url": "",
+      "id": "4MXpwxe"
     },
     {
-      "cpf": "12345678909",
+      "cpf": "53991288658",
       "senha": "1234",
       "tipo": "paciente",
-      "nome": "Gilberto Fonseca",
-      "url": "https://topdezmelhores.com.br/wp-content/uploads/2023/10/image-112.png",
+      "nome": "Henrique Kuhn",
+      "url": "http://localhost:5173/fotos/RiqueHiDoctor.png",
       "informacoes": {
-        "idade": 33,
-        "peso": 80,
-        "altura": 1.8,
-        "enfermidade": "Hipertensão",
-        "historico": [
-          {
-            "data": "18/11/2026",
-            "descricao": "Teve ataque cardíaco."
-          }
-        ]
-      },
-      "id": "jh8n7FV"
-    },
-    {
-      "cpf": "12345678908",
-      "senha": "1234",
-      "tipo": "paciente",
-      "nome": "Marcio Quintana",
-      "url": "https://th.bing.com/th/id/OIP.OeLrQ_EDldcR40o9gp50RwHaLH?w=203&h=304&c=7&r=0&o=7&pid=1.7&rm=3",
-      "informacoes": {
-        "idade": 40,
-        "peso": 70,
-        "altura": 1.7,
-        "enfermidade": "Hipertensão",
+        "idade": 28,
+        "peso": 100,
+        "altura": 1.65,
+        "enfermidade": "Sobrepeso, Pressão Alta",
         "historico": []
       },
-      "id": "kp4J2RB"
+      "id": "5NWoVZa"
     },
     {
-      "cpf": "12345678907",
+      "cpf": "04670917000",
       "senha": "1234",
       "tipo": "paciente",
-      "nome": "Gabriel Moreira",
-      "url": "https://img.magnific.com/fotos-premium/um-jovem-com-camisa-branca-e-gravata_871710-16161.jpg",
+      "nome": "Cristhofer",
+      "url": "http://localhost:5173/fotos/Cris.png",
       "informacoes": {
-        "idade": 22,
-        "peso": 64,
-        "altura": 1.68,
-        "enfermidade": "Diabetes",
+        "idade": 19,
+        "peso": 90,
+        "altura": 1.73,
+        "enfermidade": "Sobrepeso",
         "historico": []
       },
-      "id": "1rHiA8q"
+      "id": "wkx--8r"
     },
     {
-      "cpf": "12345678906",
+      "cpf": "03745923068",
       "senha": "1234",
       "tipo": "paciente",
-      "nome": "João Vitor da Silva",
-      "url": "https://tse2.mm.bing.net/th/id/OIP.T5MeHDyH1DojwnB_QfiQ0AHaFl?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "nome": "Pedro Quadros",
+      "url": "http://localhost:5173/fotos/Pedro.png",
       "informacoes": {
-        "idade": 60,
-        "peso": 58,
-        "altura": 1.64,
+        "idade": 18,
+        "peso": 72,
+        "altura": 1.78,
         "enfermidade": "Arritmia",
         "historico": []
       },
-      "id": "aZ2jpuM"
+      "id": "7iY4sqN"
     },
     {
-      "cpf": "12345678905",
+      "cpf": "07937425087",
       "senha": "1234",
       "tipo": "paciente",
-      "nome": "Silvana Gomes",
-      "url": "https://img.magnific.com/fotos-premium/a-woman-with-white-hair-and-a-black-top_871710-10202.jpg",
+      "nome": "Rafael Batista",
+      "url": "http://localhost:5173/fotos/Rafael.png",
       "informacoes": {
-        "idade": 80,
-        "peso": 54,
+        "idade": 25,
+        "peso": 64,
         "altura": 1.7,
-        "enfermidade": "Insuficiencia Cardíaca",
+        "enfermidade": "Daltonismo",
         "historico": []
       },
-      "id": "h36gyUK"
+      "id": "dPifa-S"
     }
   ],
   "medicoes": [],
